@@ -1,0 +1,15 @@
+{
+  "archivo": "orbita-movil_1.14.apk",
+  "bytes": 267597,
+  "nombre": "Órbita móvil",
+  "notes": "• Mejoras y correcciones",
+  "platforms": {
+    "android": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTjlvQVYzM3doajB1bGt5T0tPMlBwZ01yL2hvN012cUI1c0M5dEpYTXUrb3l5R3owMmVkNWlPdXl3UWE2em4venViNTNuSWhSTlBrNjJRQVRJVHFzOWltMktpSUV0U2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTM1OTk2CWZpbGU6b3JiaXRhLW1vdmlsXzEuMTQuYXBrClk4UFdNUVFLeUF0cGlOMHVHMURIL0kzVXFjdWtjZFNiOS9MRThZREwvWWI2QjhlaEVSekRXSng1a1daSTdLVjh2S1RSVnNHMloySWFYZjI1eit6OUNBPT0K",
+      "url": "https://github.com/joseaortega-a11y/hangar-releases/releases/download/orbita-movil-v1.14/orbita-movil_1.14.apk"
+    }
+  },
+  "pub_date": "2026-11-29T07:06:43.467358400+00:00",
+  "tipo": "apk",
+  "version": "1.14"
+}
