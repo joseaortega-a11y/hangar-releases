@@ -1,0 +1,15 @@
+{
+  "archivo": "orbita-pro_1.0.1_x64-setup.exe",
+  "bytes": 4816901,
+  "nombre": "Órbita Pro",
+  "notes": "• Mejoras y correcciones",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTjlvQVYzM3doajdidGlJTkdmeUJIdFRPTEM1Zk5aV2ZlZDNWTEd1dkFvVzZuYkUyaGNDWERwMnRjdzJ2RHFyQ0l2TGZwWUplRk9POUI2RTgzWWdjL0tmaW5JSnRtVEE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTM1MDg5CWZpbGU6b3JiaXRhLXByb18xLjAuMV94NjQtc2V0dXAuZXhlCnh1c3Y0bGU2ZldITzMwTEFjNk5nWHRwc1JLVWYxNm1TYUVsd095Q3E2aklRWExKdTMyRWhnNHBuK0psTkVEN3lDV045VkF0NlJ1SW5TQVNRdmpoSkJBPT0K",
+      "url": "https://github.com/joseaortega-a11y/hangar-releases/releases/download/orbita-pro-v1.0.1/orbita-pro_1.0.1_x64-setup.exe"
+    }
+  },
+  "pub_date": "2026-11-29T06:51:44.890093200+00:00",
+  "tipo": "tauri",
+  "version": "1.0.1"
+}
