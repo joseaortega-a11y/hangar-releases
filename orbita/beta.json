@@ -1,15 +1,15 @@
 {
-  "archivo": "orbita_1.0.1.zip",
+  "archivo": "orbita_1.1.0.zip",
   "bytes": 1771496,
   "nombre": "Órbita",
-  "notes": "Versión completa",
+  "notes": "• Cambios en .gitignore, 1.15, window.json",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTjlvQVYzM3doajdCRlRHWER4Qy9PQlJDUHZBbFE2SklRendTZTlTZ0t6dlFUTVF0cTlvOTkzaWhsdmN4dlU1dnRhQzBHOG5Oblp1KzUwc0hLakNJWjE0T3pUMHRLbkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTM0MjM3CWZpbGU6b3JiaXRhXzEuMC4xLnppcAo4QU1Jc25CR1VQL1VlZTFXc0FIMEZsamNGb2hSTWlEMmVNL1ZXMjc3QTNwV2Z4OVlIQXROVHdZcStRaGZ6b21oSTIvb0Z2YXpGSldKbDVHRU5XSzJCUT09Cg==",
-      "url": "https://github.com/joseaortega-a11y/hangar-releases/releases/download/orbita-v1.0.1/orbita_1.0.1.zip"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTjlvQVYzM3doajduSUx4eS9DYXdiQ01jMWpSSHQ0azIwbEQ0WWRNRzgyVzhYZk4zejZ5cEFvT3ZlRm14OXJXYWFheEUxYjBZc0loNGNtaTdSVXEwL0dlV21oVEtIbFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTM1NjYxCWZpbGU6b3JiaXRhXzEuMS4wLnppcApUcnZWV2VYQVJ6NEtHRWJCSUtaTEpDOHFYV2lpN1F3eGZadEplZGphV3RLd2FwOTgrRjY0YkhSdUs5cHd1RGRKV0RJZW5RRWx2M0Q5RERmRUxHUm1EZz09Cg==",
+      "url": "https://github.com/joseaortega-a11y/hangar-releases/releases/download/orbita-v1.1.0/orbita_1.1.0.zip"
     }
   },
-  "pub_date": "2026-11-29T06:37:27.615835+00:00",
+  "pub_date": "2026-11-29T07:01:08.114763200+00:00",
   "tipo": "powershell",
-  "version": "1.0.1"
+  "version": "1.1.0"
 }
