@@ -1,0 +1,15 @@
+{
+  "archivo": "orbita_1.0.1.zip",
+  "bytes": 1771496,
+  "nombre": "Órbita",
+  "notes": "Versión completa",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTjlvQVYzM3doajdCRlRHWER4Qy9PQlJDUHZBbFE2SklRendTZTlTZ0t6dlFUTVF0cTlvOTkzaWhsdmN4dlU1dnRhQzBHOG5Oblp1KzUwc0hLakNJWjE0T3pUMHRLbkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTM0MjM3CWZpbGU6b3JiaXRhXzEuMC4xLnppcAo4QU1Jc25CR1VQL1VlZTFXc0FIMEZsamNGb2hSTWlEMmVNL1ZXMjc3QTNwV2Z4OVlIQXROVHdZcStRaGZ6b21oSTIvb0Z2YXpGSldKbDVHRU5XSzJCUT09Cg==",
+      "url": "https://github.com/joseaortega-a11y/hangar-releases/releases/download/orbita-v1.0.1/orbita_1.0.1.zip"
+    }
+  },
+  "pub_date": "2026-11-29T06:37:27.615835+00:00",
+  "tipo": "powershell",
+  "version": "1.0.1"
+}
